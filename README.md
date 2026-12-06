@@ -6,7 +6,7 @@ A normalized (3NF) relational database in **SQL Server (T-SQL)** for managing li
 Managing events manually leads to overbooked tickets, mismatched attendee data and delayed revenue tracking. This database enforces integrity with constraints, validates ticket stock in a stored procedure, and provides ready-made reports for organizers.
 
 ## Database design
-![ER Diagram](er_diagram.png)
+![ER Diagram](er-diagram.png)
 
 Six core tables with primary keys, foreign keys and CHECK/UNIQUE constraints:
 
