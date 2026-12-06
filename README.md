@@ -1,4 +1,4 @@
-<img width="552" height="552" alt="image" src="https://github.com/user-attachments/assets/a7eb37a1-84d2-4d42-b78d-9b4b4129379f" /># Event Registration & Ticketing System (EventTicketingDB)
+# Event Registration & Ticketing System (EventTicketingDB)
 
 A normalized (3NF) relational database in **SQL Server (T-SQL)** for managing live events, venues, ticket tiers, attendee registrations and payments. Built for the Database Systems course at DUET, Karachi.
 
@@ -7,6 +7,7 @@ Managing events manually leads to overbooked tickets, mismatched attendee data a
 
 ## Database design
 ![ER Diagram](er_diagram.png)
+
 Six core tables with primary keys, foreign keys and CHECK/UNIQUE constraints:
 
 | Table | Purpose |
